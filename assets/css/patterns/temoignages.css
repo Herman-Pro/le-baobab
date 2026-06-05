@@ -1,0 +1,82 @@
+/* ============================================================
+   TÉMOIGNAGES — Avis clients
+   Fichier : assets/css/patterns/temoignages.css
+   ============================================================ */
+
+.temo-card {
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.temo-card:hover {
+  border-color: rgba(232, 160, 69, 0.3);
+  box-shadow: var(--shadow-md);
+}
+
+/* Guillemet décoratif */
+.temo-card__quote-mark {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-6);
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--color-primary-50);
+  pointer-events: none;
+  user-select: none;
+}
+
+.temo-card__stars {
+  color: var(--color-primary-500);
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+}
+
+.temo-card__text {
+  font-style: italic;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--color-gray-700);
+  flex: 1;
+}
+
+.temo-card__author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.temo-card__avatar {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-500);
+  color: #1a1208;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.temo-card__name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+
+.temo-card__role {
+  font-size: 0.75rem;
+  color: var(--color-gray-400);
+  margin-top: var(--space-1);
+}

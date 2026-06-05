@@ -1,0 +1,60 @@
+/* ============================================================
+   THEME — Le Baobab · Thème sombre africain
+   Fichier : assets/css/base/theme.css
+
+   Couleurs inspirées de l'Afrique de l'Ouest :
+   ambre chaud, brun profond, terra cotta.
+   Tous les composants du kit lisent ces variables.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap');
+
+:root {
+
+  /* === TYPOGRAPHIE === */
+  --font-base:    'DM Sans', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  /* === COULEURS FOND (thème sombre) === */
+  --color-bg-base:  #1a1208;   /* fond principal — brun très sombre */
+  --color-bg-alt:   #241a0e;   /* fond alterné — légèrement plus clair */
+  --color-bg-card:  #2e2215;   /* fond des cards */
+  --color-bg-dark:  #0f0a04;   /* footer */
+  --color-bg-input: #2e2215;   /* fond des champs */
+  --color-bg-nav:   rgba(26, 18, 8, 0.96); /* navbar semi-transparente */
+
+  /* === COULEUR PRINCIPALE — Ambre === */
+  --color-primary-500: #e8a045;
+  --color-primary-600: #c17d1e;
+  --color-primary-50:  rgba(232, 160, 69, 0.12);
+
+  /* === COULEUR ACCENT — Terra cotta === */
+  --color-accent:      #c4603a;
+
+  /* === COULEURS TEXTE (inversées sur fond sombre) === */
+  --color-gray-900: #fff9f0;   /* texte principal — crème chaud */
+  --color-gray-700: #d4c4a8;   /* texte secondaire */
+  --color-gray-400: #8a7a64;   /* texte atténué */
+  --color-gray-200: #3a2e20;   /* très léger sur sombre */
+  --color-gray-100: #2e2215;   /* fond hover sur sombre */
+  --color-gray-50:  #241a0e;   /* fond section alternée */
+
+  /* === NEUTRES === */
+  --color-white:         #2e2215;   /* "blanc" → fond card sombre */
+  --color-black:         #000000;
+  --color-border:        rgba(232, 160, 69, 0.15);
+  --color-text-inverse:  #fff9f0;   /* texte clair sur fond sombre */
+
+  /* === OMBRES — renforcées (fond sombre) === */
+  --shadow-sm: 0 2px 8px  rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+
+  /* === ÉTATS === */
+  --color-success:        #22c55e;
+  --color-success-bg:     rgba(34, 197, 94, 0.1);
+  --color-success-border: rgba(34, 197, 94, 0.3);
+  --color-error:          #ef4444;
+  --color-error-bg:       rgba(239, 68, 68, 0.1);
+  --color-error-border:   rgba(239, 68, 68, 0.3);
+}

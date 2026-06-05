@@ -1,0 +1,72 @@
+/* ============================================================
+   TYPOGRAPHIE — Le Baobab
+   Fichier : assets/css/base/typography.css
+
+   Playfair Display → titres (élégance, identité africaine premium)
+   DM Sans          → corps (lisibilité moderne)
+   ============================================================ */
+
+body {
+  font-family: var(--font-base);
+  font-size:   1rem;
+  line-height: 1.5;
+  color:       var(--color-gray-900);
+  background-color: var(--color-bg-base);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-gray-900);
+}
+
+h1 { font-size: 2.25rem;  }
+h2 { font-size: 1.75rem;  }
+h3 { font-size: 1.3rem;   }
+h4 { font-size: 1.1rem;   }
+h5 { font-size: 1rem;     }
+h6 { font-size: 0.875rem; }
+
+p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-gray-700);
+}
+
+small { font-size: 0.85rem; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+/* ── Responsive ── */
+@media (min-width: 48rem) {
+  h1 { font-size: 3rem;   }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.5rem; }
+}
+
+@media (min-width: 64rem) {
+  h1 { font-size: 3.75rem; }
+  h2 { font-size: 2.75rem; }
+  h3 { font-size: 1.75rem; }
+}
+
+/* ── Titres de section ── */
+.section__title {
+  font-family: var(--font-display);
+}
+
+/* ── Classe display pour grands titres hero ── */
+.display-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--color-gray-900);
+}
+
+.display-title em {
+  color: var(--color-primary-500);
+  font-style: italic;
+  font-weight: 400;
+}

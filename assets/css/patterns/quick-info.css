@@ -1,0 +1,67 @@
+/* ============================================================
+   QUICK INFO — Bande d'informations rapides
+   Fichier : assets/css/patterns/quick-info.css
+   ============================================================ */
+
+.quick-info {
+  background-color: var(--color-bg-alt);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.quick-info__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.quick-info__item {
+  flex: 1;
+  min-width: 160px;
+  padding: var(--space-6) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+  border-right: 1px solid var(--color-border);
+  transition: background-color var(--transition-base);
+}
+
+.quick-info__item:last-child {
+  border-right: none;
+}
+
+.quick-info__item:hover {
+  background-color: var(--color-primary-50);
+}
+
+.quick-info__icon {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-1);
+}
+
+.quick-info__label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-primary-500);
+  font-weight: 700;
+}
+
+.quick-info__value {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--color-gray-900);
+  font-weight: 700;
+}
+
+@media (max-width: 47.99rem) {
+  .quick-info__item {
+    flex: 1 1 50%;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .quick-info__item:nth-child(2n) {
+    border-right: none;
+  }
+}

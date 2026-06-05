@@ -1,0 +1,72 @@
+/* ============================================================
+   GALERIE — Grille photos
+   Fichier : assets/css/patterns/galerie.css
+   ============================================================ */
+
+.galerie__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 200px);
+  gap: var(--space-3);
+}
+
+@media (min-width: 48rem) {
+  .galerie__grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 200px);
+  }
+}
+
+.galerie__item {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: block;
+  transition: transform var(--transition-slow), box-shadow var(--transition-slow);
+  position: relative;
+  cursor: pointer;
+  background-color: var(--color-bg-card);
+}
+
+.galerie__item:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-lg);
+  z-index: 1;
+}
+
+/* Image couvre tout l'item */
+.galerie__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.galerie__item:hover img {
+  transform: scale(1.06);
+}
+
+/* Disposition spéciale desktop */
+@media (min-width: 48rem) {
+  .galerie__item:nth-child(1) { grid-column: span 2; }
+  .galerie__item:nth-child(4) { grid-row:    span 2; }
+}
+
+/* Overlay au hover */
+.galerie__overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.55), transparent);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-4);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.galerie__item:hover .galerie__overlay { opacity: 1; }
+
+.galerie__label {
+  font-size: 0.8rem;
+  color: var(--color-text-inverse);
+  font-weight: 500;
+}

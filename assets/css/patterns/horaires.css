@@ -1,0 +1,97 @@
+/* ============================================================
+   HORAIRES & LOCALISATION
+   Fichier : assets/css/patterns/horaires.css
+   ============================================================ */
+
+.horaires__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.horaires__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.9rem;
+}
+
+.horaires__item:last-child { border-bottom: none; }
+
+.horaires__day { color: var(--color-gray-700); }
+
+.horaires__time {
+  color: var(--color-gray-900);
+  font-weight: 600;
+}
+
+.horaires__closed { color: var(--color-accent); }
+
+/* Alerte réservation */
+.horaires__note {
+  margin-top: var(--space-6);
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-primary-50);
+  border: 1px solid rgba(232, 160, 69, 0.25);
+  border-radius: var(--radius-lg);
+  font-size: 0.85rem;
+  color: var(--color-gray-700);
+  line-height: 1.6;
+}
+
+.horaires__note strong { color: var(--color-primary-500); }
+
+/* Map placeholder */
+.map-placeholder {
+  height: 280px;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  font-size: 3rem;
+}
+
+.map-placeholder__address {
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--color-gray-700);
+  line-height: 1.6;
+}
+
+.map-placeholder__address strong {
+  color: var(--color-primary-500);
+}
+
+/* ============================================================
+   RÉSERVATION CTA
+   Fichier : assets/css/patterns/reservation.css
+   ============================================================ */
+
+.reservation {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 50%, rgba(196, 96, 58, 0.1), transparent),
+    var(--color-bg-alt);
+  border-top:    1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.reservation__icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-4);
+}
+
+.reservation__subtitle {
+  color: var(--color-gray-700);
+  font-size: 1rem;
+  max-width: 32rem;
+  margin: 0 auto var(--space-8);
+  line-height: 1.7;
+}
